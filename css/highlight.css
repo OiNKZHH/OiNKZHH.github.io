@@ -1,0 +1,3 @@
+/* 代码块基础样式（浅色）。原文件为空，导致代码块文字不可读，这里补一份最小可用样式。 */
+.markdown-body pre { background: #f6f8fa; }
+.hljs { display: block; overflow-x: auto; background: #f6f8fa; color: #24292e; }
